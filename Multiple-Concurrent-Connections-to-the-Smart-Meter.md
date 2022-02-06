@@ -39,5 +39,5 @@ I use the following configuration in `ser2net.conf` for my DSMR 5.0 smart meter:
 Connection | config.json | Relay to Other Homebridge P1 | Relay to Other P1 Clients
 -- | -- | -- | --
 Serial port | _(none for automatic discovery)_<br>`"serialPort": "/dev/ttyUSB0"` | Set `wsPort` and use a web socket<br>connection for the other instance. | n/a
-`ser2net` | `"serialPort": "`_hostname_`:`_port_ | Set `wsPort` and use a web socket<br>connection for the other instance. | Configure `ser2net` to allow multiple connections<br>and configure other P1 client to use `ser2net`.
-Web socket | `"host": "`_hostname_`:`_port_ | n/a | n/a
+`ser2net` | `"serialPort": "`_hostname_`:`_port_`"` | Set `wsPort` and use a web socket<br>connection for the other instance. | Configure `ser2net` to allow multiple connections<br>and configure other P1 client to use `ser2net`.
+Web socket | `"host": "`_hostname_`:`_port_`"` | n/a | n/a
